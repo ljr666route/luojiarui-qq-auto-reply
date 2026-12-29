@@ -4,7 +4,7 @@
 
 # 罗嘉瑞自动回复
 
-**安卓 QQ 自动回复 LSPosed 模块 —— 有人发消息，AI 帮你回。**
+**安卓 QQ 自动回复 —— 有人发消息，AI 帮你回。三种模式，有没有 Root 都能用。**
 
 [![Version](https://img.shields.io/badge/version-v2.4.8-blue)](https://github.com/ljr666route/luojiarui-qq-auto-reply)
 [![License](https://img.shields.io/badge/license-GPL--3.0-green)](LICENSE-GPL-3.0.txt)
@@ -29,13 +29,24 @@
 | 💬 群聊 + 私聊 | 两个场景都能触发，可分别开关 |
 | 🛡️ 防刷屏 | 合并窗口，短时间多条消息合并处理，不连环轰炸 |
 | 🎨 KernelSU 风格界面 | 管理界面照 KernelSU 源码风格，干净好用 |
-| 🔧 LSPosed 模块 | Hook QQ 消息收发，不改 QQ 本体 |
+| 🔀 三种模式 | Root+LSPosed / Root免框架 / 无Root，按你的手机情况选 |
+| 🌙 熄屏也能回 | 熄屏保活、防冻结，来消息自动亮屏解锁回复 |
+
+## 三种模式
+
+| 模式 | 需要什么 | 怎么工作 |
+|---|---|---|
+| **① Root + LSPosed** | Root + LSPosed 框架 | Hook QQ 消息收发，最稳最强；熄屏保活、防冻结、积压补触发 |
+| **② Root 免框架** | 只要 Root，不用 LSPosed | Root 自动放行无障碍+通知监听等全部权限，来消息自动亮屏解锁回复，回完退桌面熄屏 |
+| **③ 无 Root** | 什么都不用刷 | 无障碍 + 通知监听实现自动回复，熄屏来消息自动亮屏解锁（需无锁屏密码） |
+
+没 Root 选③，有 Root 不想装框架选②，追求最稳选①。
 
 ## 怎么用
 
-1. 手机装好 **LSPosed**（需要 Root / KernelSU 等环境）
-2. 安装本模块 APK，在 LSPosed 里启用，作用域勾选 **QQ**
-3. 打开模块管理界面，填入你的 AI 接口：
+1. 安装 APK，打开后先选模式（上面三种选一种）
+2. 按界面提示把该模式要的权限开好（Root 模式大多自动放行）
+3. 填入你的 AI 接口：
    - **Base URL**：你的 AI 服务地址（OpenAI 兼容格式）
    - **模型**：模型名称
    - **Key**：你的 API 密钥
