@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.dashixiong.xiaoshimei" android:versionCode="248" android:versionName="2.4.8">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <queries>
+        <package android:name="com.tencent.mobileqq"/>
+        <package android:name="org.lsposed.manager"/>
+        <package android:name="io.github.lsposed.manager"/>
+    </queries>
+    <application android:usesCleartextTraffic="true" android:label="罗嘉瑞自动回复" android:icon="@mipmap/ic_launcher" android:allowBackup="true" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".ConfigActivity" android:exported="true" android:label="罗嘉瑞自动回复">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".WakeActivity" android:exported="false" android:excludeFromRecents="true" android:noHistory="true" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:name=".NotifyService" android:exported="true"
+            android:label="罗嘉瑞自动回复通知监听"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:name=".AccessService" android:exported="true"
+            android:label="罗嘉瑞自动回复无障碍"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service"/>
+        </service>
+        <service android:name=".KeepAlive$KeepAliveService" android:exported="false" android:foregroundServiceType="dataSync"/>
+        <receiver android:name=".KeepAlive$BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <provider android:name=".ApkProvider"
+            android:authorities="com.dashixiong.xiaoshimei.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true"/>
+        <meta-data android:name="xposedmodule" android:value="true"/>
+        <meta-data android:name="xposeddescription" android:value="QQ私聊群聊AI自动回复，root/无root双模式，卡密验证。作者：大师兄罗嘉瑞和可爱的小师妹"/>
+        <meta-data android:name="xposedminversion" android:value="82"/>
+        <meta-data android:name="xposedscope" android:resource="@array/xposed_scope"/>
+    </application>
+</manifest>
