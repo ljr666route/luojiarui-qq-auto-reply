@@ -77,7 +77,7 @@ res/          图标与界面资源
 
 ## 关键词
 
-QQ自动回复 · QQ机器人 · QQ自动答复 · 安卓自动回复 · 无Root自动回复 · Root自动回复 · LSPosed模块 · Xposed模块 · 无障碍自动回复 · 通知监听自动回复 · AI聊天机器人 · 群聊自动回复 · 私聊自动回复 · 熄屏自动回复 · KernelSU · Magisk
+罗嘉瑞 · 罗嘉瑞自动回复 · luojiarui · QQ自动回复 · QQ机器人 · QQ自动答复 · 安卓自动回复 · 无Root自动回复 · Root自动回复 · LSPosed模块 · Xposed模块 · 无障碍自动回复 · 通知监听自动回复 · AI聊天机器人 · 群聊自动回复 · 私聊自动回复 · 熄屏自动回复 · KernelSU · Magisk
 
 QQ auto reply · QQ bot · Android auto reply · LSPosed module · Xposed module · AI chatbot · accessibility auto reply · no-root auto reply
 
