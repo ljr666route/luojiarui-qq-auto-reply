@@ -75,6 +75,12 @@ res/          图标与界面资源
 - 仅供学习研究，使用后果自负，请遵守 QQ 及相关平台规则
 - 界面部分基于 [KernelSU](https://github.com/tiann/KernelSU)（GPL-3.0），见 `NOTICE-KernelSU.md`
 
+## 关键词
+
+QQ自动回复 · QQ机器人 · QQ自动答复 · 安卓自动回复 · 无Root自动回复 · Root自动回复 · LSPosed模块 · Xposed模块 · 无障碍自动回复 · 通知监听自动回复 · AI聊天机器人 · 群聊自动回复 · 私聊自动回复 · 熄屏自动回复 · KernelSU · Magisk
+
+QQ auto reply · QQ bot · Android auto reply · LSPosed module · Xposed module · AI chatbot · accessibility auto reply · no-root auto reply
+
 ## 许可证
 
 [GPL-3.0](LICENSE-GPL-3.0.txt)
